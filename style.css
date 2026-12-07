@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #6a0572; /* Deep Purple */
+    --secondary-color: #af05a4; /* Lighter Purple */
+    --accent-color: #ffc400; /* Bright Yellow/Gold */
+    --text-color-light: #f4f4f4;
+    --text-color-dark: #333;
+    --bg-color-light: #ffffff;
+    --bg-color-dark: #f0f0f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color-dark);
+    background-color: var(--bg-color-light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--text-color-light);
+    text-align: center;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-section p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background-color: #e6b300; /* Slightly darker accent */
+    transform: translateY(-3px);
+}
+
+/* Sections General */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2.5em;
+    margin-bottom: 60px;
+    color: var(--primary-color);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* Features Section */
+.features-section {
+    background-color: var(--bg-color-dark);
+}
+
+.features-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.feature-box {
+    background-color: var(--bg-color-light);
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    flex: 1 1 300px; /* Flexbox for responsiveness */
+    min-width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-box i {
+    font-size: 3.5em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.feature-box h3 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+.feature-box p {
+    font-size: 1em;
+    color: var(--text-color-dark);
+}
+
+/* Pricing Section */
+.pricing-section {
+    background: linear-gradient(to right, var(--bg-color-light) 50%, var(--primary-color) 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    padding: 80px 20px;
+}
+
+.pricing-section h2 {
+    color: var(--text-color-dark);
+}
+
+.pricing-section .price-card {
+    background-color: var(--primary-color); /* Highlight with primary color */
+    color: var(--text-color-light);
+    padding: 50px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    margin: 0 auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-section .price-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.price-card h3 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    color: var(--accent-color);
+}
+
+.price-card .price {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: var(--text-color-light);
+}
+
+.price-card .price span {
+    font-size: 0.4em;
+    font-weight: 300;
+    opacity: 0.8;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 40px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.price-card ul li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    position: relative;
+    padding-left: 25px;
+}
+
+.price-card ul li::before {
+    content: "\f00c"; /* Font Awesome check icon */
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: var(--accent-color);
+    position: absolute;
+    left: 0;
+    top: 2px;
+}
+
+.pricing-section .btn {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.pricing-section .btn:hover {
+    background-color: #e6b300;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--bg-color-dark);
+}
+
+.contact-section form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--bg-color-light);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section input[type="text"],
+.contact-section input[type="email"],
+.contact-section textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-section input[type="text"]:focus,
+.contact-section input[type="email"]:focus,
+.contact-section textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(106, 5, 114, 0.2);
+    outline: none;
+}
+
+.contact-section textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-section .btn {
+    align-self: flex-start; /* Align button to the left within the form */
+    margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--primary-color);
+    color: var(--text-color-light);
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.9em;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #e6b300;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5em;
+    }
+
+    .hero-section p {
+        font-size: 1em;
+    }
+
+    section h2 {
+        font-size: 2em;
+    }
+
+    .features-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-box {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .pricing-section {
+        background: var(--bg-color-light); /* Remove split background on small screens */
+    }
+
+    .pricing-section .price-card {
+        margin: 0 10px;
+    }
+
+    .contact-section form {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 80px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 2em;
+    }
+
+    .hero-section p {
+        font-size: 0.9em;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+
+    section {
+        padding: 60px 15px;
+    }
+
+    section h2 {
+        font-size: 1.8em;
+        margin-bottom: 40px;
+    }
+
+    .feature-box h3 {
+        font-size: 1.5em;
+    }
+
+    .price-card h3 {
+        font-size: 1.8em;
+    }
+
+    .price-card .price {
+        font-size: 3em;
+    }
+
+    .footer {
+        padding: 20px 15px;
+        font-size: 0.8em;
+    }
+}
